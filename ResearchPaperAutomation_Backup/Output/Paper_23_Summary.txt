@@ -1,0 +1,19 @@
+﻿# Research Paper Summary
+
+## 1. Research Objective
+The research aimed to identify and analyze the usage of mobile devices for English language learning, exploring reasons for their use, resources and tools, mobile encounters, language practiced, and study performance.
+
+## 2. Methodology
+The research utilized a mixed-methods approach, combining qualitative and quantitative analysis. Qualitative analysis involved the use of a word processor program to highlight and code recurring themes and categories in the data. Quantitative analysis counted and calculated percentages of interviewees' responses. The interviews were semi-structured, allowing for the interviewee to elaborate on their experiences and freely elaborate upon their answers.
+
+## 3. Data Source
+The dataset consisted of interviews with study participants who used mobile devices for English language learning. The participants were informed about the study and granted permission to be digitally recorded. The interviews were conducted in Polish to avoid potential misunderstandings. The data were transcribed and analyzed using Microsoft Word 2016.
+
+## 4. Major Findings
+The major findings of the research included the following thematic categories: usage of mobile devices, reasons for using mobile devices, resources and tools, mobile encounters, language practiced, and study performance. Specifically, the usage of mobile devices was further divided into categories such as organizing formal or informal sessions, learning most frequently, and feeling that mobile devices help them learn more time.
+
+## 5. Conclusion
+The research concluded that mobile devices are widely used for English language learning, with participants engaging in various sessions and learning activities. Participants also reported feeling that mobile devices help them dedicate more time to learning. The findings suggest that mobile devices are a valuable tool for English language learning, particularly in terms of organization and convenience.
+
+## 6. Limitations
+Not available in the retrieved paper content.

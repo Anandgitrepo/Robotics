@@ -1,0 +1,25 @@
+﻿# Research Paper Summary
+
+## 1. Research Objective
+
+The research aimed to identify and analyze the usage of mobile devices in English language learning, exploring the reasons for their use, the resources and tools employed, and the impact on study performance.
+
+## 2. Methodology
+
+The research methodology involved a qualitative and quantitative analysis of interview data. The qualitative analysis was conducted through the use of a word processor program, where the researcher highlighted and coded recurring themes and ideas. The quantitative analysis counted the number of responses and calculated percentages. The interviews were semi-structured, allowing the researcher to follow up on interesting developments and encourage participants to elaborate on their experiences.
+
+## 3. Data Source
+
+The dataset consisted of interviews with study participants who used mobile devices for English language learning. The participants were informed about the study and given permission to be digitally recorded. The interviews were conducted in Polish to avoid potential misunderstandings and to allow participants to freely elaborate on their answers.
+
+## 4. Major Findings
+
+The major findings of the research included the following thematic categories: usage of mobile devices, reasons for using mobile devices, resources and tools, mobile encounters, language practiced, and study performance. Specifically, the usage of mobile devices was categorized into regular formal or informal sessions, learning activities, and the impact on study time.
+
+## 5. Conclusion
+
+The research concluded that mobile devices have a significant impact on English language learning, particularly in terms of the frequency of learning activities and the amount of time devoted to language study. The findings suggest that mobile devices are a valuable resource for English language learners, especially when used regularly and for frequent learning activities.
+
+## 6. Limitations
+
+Not available in the retrieved paper content.

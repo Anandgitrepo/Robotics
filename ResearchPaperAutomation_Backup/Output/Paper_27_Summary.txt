@@ -1,0 +1,19 @@
+﻿# Research Paper Summary
+
+## 1. Research Objective
+The research aimed to identify and analyze the usage of mobile devices for English language learning, exploring the reasons for their use, the resources and tools employed, the nature of mobile encounters, the languages practiced, and the impact on study performance.
+
+## 2. Methodology
+The research utilized a mixed-methods approach, combining qualitative and quantitative analysis. The qualitative analysis involved the use of a word processor program with highlighting features to code and analyze the interview data. The quantitative analysis counted the number of responses and calculated percentages. The interviews were semi-structured, allowing for the exploration of participants' learning experiences and behaviors concerning the use of mobile devices for English study. The data were collected through a series of questions designed to elicit information about the participants' mobile device usage, learning sessions, and language learning outcomes.
+
+## 3. Data Source
+The dataset consisted of interview transcripts conducted in Polish, which were translated by the researcher into English for the paper. The participants were study participants who were informed about the interview's purpose and given permission to be digitally recorded. The data were analyzed using Microsoft Word 2016 for partial transcription and coding.
+
+## 4. Major Findings
+The major findings of the research were organized into thematic categories: usage of mobile devices, reasons for using mobile devices, resources and tools, mobile encounters, language practiced, and study performance. Specifically, the usage of mobile devices was categorized into regular formal or informal sessions, the most frequently learned content, and the impact on the amount of time spent learning English. The reasons for using mobile devices included convenience and accessibility. Resources and tools used were primarily mobile devices themselves. Mobile encounters were described as informal learning sessions. The languages practiced were English, and the study performance showed improvements in language learning outcomes due to the use of mobile devices.
+
+## 5. Conclusion
+The research concluded that mobile devices play a significant role in English language learning, offering convenience and flexibility. Participants reported using mobile devices for both formal and informal learning sessions, with the most frequently learned content being English. The use of mobile devices led to an increase in the amount of time spent on English learning and was considered by participants as an experienced user of such devices. The findings suggest that mobile devices can be effective tools for enhancing language learning, particularly when used in conjunction with structured learning sessions.
+
+## 6. Limitations
+The research is limited by its reliance on self-reported data, which may introduce bias. Additionally, the study's findings are specific to the Polish context and may not be generalizable to other cultural or linguistic contexts.

@@ -1,0 +1,19 @@
+﻿# Research Paper Summary
+
+## 1. Research Objective
+The research objective was to identify and analyze the usage of mobile devices in English language learning, exploring the reasons for their use, the resources and tools employed, the types of encounters, the languages practiced, and the impact on study performance.
+
+## 2. Methodology
+The research methodology involved qualitative and quantitative analysis of the data. The qualitative analysis was conducted through partial transcription of the interview data using Microsoft Word 2016, with the researcher highlighting recurring themes and categories. The quantitative analysis counted the number of responses and calculated percentages. The semi-structured interviews were conducted in Polish to ensure participants could freely elaborate on their answers.
+
+## 3. Data Source
+The dataset consisted of semi-structured interviews with study participants who were students using mobile devices for English language learning. The participants were informed about the study and given permission to be digitally recorded. The interviews covered topics such as the use of mobile devices, organizing learning sessions, learning content, time devoted to learning, and self-assessment of experience.
+
+## 4. Major Findings
+The major findings included the thematic categories of usage of mobile devices, reasons for using mobile devices, resources and tools, mobile encounters, language practiced, and study performance. Specifically, the usage of mobile devices was categorized into formal and informal learning sessions, with learning content ranging from vocabulary and grammar to listening and speaking skills. Participants reported feeling that mobile devices allowed them to devote more time to learning and considered themselves experienced users of mobile devices.
+
+## 5. Conclusion
+The research concluded that mobile devices play a significant role in English language learning, offering convenience and flexibility. Participants reported using mobile devices for various learning activities, with a preference for vocabulary and grammar exercises. The findings suggest that mobile devices can enhance learning experiences and contribute positively to study performance when used appropriately.
+
+## 6. Limitations
+Not available in the retrieved paper content.
